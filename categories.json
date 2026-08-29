@@ -1,0 +1,18 @@
+[
+    { "id": 1, "name": "All", "icon": "📋" },
+    { "id": 2, "name": "Agriculture", "icon": "🌾" },
+    { "id": 3, "name": "Education", "icon": "🎓" },
+    { "id": 4, "name": "Medical", "icon": "⚕️" },
+    { "id": 5, "name": "Startup/MSME/Business", "icon": "💼" },
+    { "id": 6, "name": "Employment, Skill & Youth Development", "icon": "💻" },
+    { "id": 7, "name": "Women & Child Welfare", "icon": "👩‍👧" },
+    { "id": 8, "name": "Housing & Rural/Urban Development", "icon": "🏠" },
+    { "id": 9, "name": "Transport", "icon": "🚌" },
+    { "id": 10, "name": "Fisheries & Animal Husbandry", "icon": "🐟" },
+    { "id": 11, "name": "Handloom & Artisan Welfare", "icon": "🧵" },
+    { "id": 12, "name": "Energy & Environment", "icon": "🌱" },
+    { "id": 13, "name": "Disability Welfare", "icon": "♿" },
+    { "id": 14, "name": "Sports, Arts & Culture", "icon": "🏆" },
+    { "id": 15, "name": "Caste & Community Welfare", "icon": "🤝" },
+    { "id": 16, "name": "Ex-Servicemen & Defence Welfare", "icon": "🎖️" }
+]
